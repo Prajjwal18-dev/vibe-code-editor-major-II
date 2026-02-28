@@ -1,3 +1,4 @@
+import { db } from "@/lib/db";
 import { Button } from "@base-ui/react";
 import Image from "next/image";
 
